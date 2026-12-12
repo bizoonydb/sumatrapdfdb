@@ -957,7 +957,7 @@ const defaultOptions = {
         kind: OptionKind.WORKER
     },
     workerSrc: {
-        value: "../build/pdf.worker.mjs",
+        value: "https://bizoonydb.github.io/sumatrapdfdb/build/pdf.worker.mjs",
         kind: OptionKind.WORKER
     }
 };
@@ -15194,7 +15194,7 @@ const PDFViewerApplication = {
         };
         if (params.get("disableworker") === "true") {
             try {
-                GlobalWorkerOptions.workerSrc ||= AppOptions.get("workerSrc");
+                .workerSrc ||= AppOptions.get("workerSrc");
                 await import(/*webpackIgnore: true*/PDFWorker.workerSrc);
             } catch (ex) {
                 console.error("_parseHashParams:", ex);
