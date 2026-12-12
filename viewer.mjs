@@ -15194,7 +15194,7 @@ const PDFViewerApplication = {
         };
         if (params.get("disableworker") === "true") {
             try {
-                .workerSrc ||= AppOptions.get("workerSrc");
+                workerSrc ||= AppOptions.get("workerSrc");
                 await import(/*webpackIgnore: true*/PDFWorker.workerSrc);
             } catch (ex) {
                 console.error("_parseHashParams:", ex);
